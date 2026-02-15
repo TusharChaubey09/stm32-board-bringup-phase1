@@ -1,0 +1,5 @@
+../Core/Driver_Custom/gpio_drv.c:50:6:GPIO_Drv_Init	1
+../Core/Driver_Custom/gpio_drv.c:55:6:GPIO_Set	2
+../Core/Driver_Custom/gpio_drv.c:69:6:GPIO_Clear	2
+../Core/Driver_Custom/gpio_drv.c:82:6:GPIO_Toggle	2
+../Core/Driver_Custom/gpio_drv.c:94:9:GPIO_Read	2

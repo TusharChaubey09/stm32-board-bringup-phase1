@@ -1,0 +1,8 @@
+../Core/Driver_Custom/spi_drv.c:16:20:SPI_CS_Low	16	static
+../Core/Driver_Custom/spi_drv.c:21:20:SPI_CS_High	16	static
+../Core/Driver_Custom/spi_drv.c:26:6:SPI_Drv_Init	4	static
+../Core/Driver_Custom/spi_drv.c:31:19:SPI_Drv_Transmit	16	static
+../Core/Driver_Custom/spi_drv.c:36:19:SPI_Drv_Receive	16	static
+../Core/Driver_Custom/spi_drv.c:41:19:SPI_Drv_TransmitReceive	32	static
+../Core/Driver_Custom/spi_drv.c:49:19:SPI_SD_Transfer	40	static
+../Core/Driver_Custom/spi_drv.c:73:20:SPI_SNR_Transfer	40	static

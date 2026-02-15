@@ -1,0 +1,4 @@
+../Core/Driver_Custom/apps_tasks.c:15:6:Task_GPIO	1
+../Core/Driver_Custom/apps_tasks.c:25:6:Task_ADC	1
+../Core/Driver_Custom/apps_tasks.c:35:6:Task_RS485	1
+../Core/Driver_Custom/apps_tasks.c:44:6:Task_SPI	1

@@ -1,0 +1,3 @@
+../Core/Src/sdcard_drv.c:14:13:SD_Init	4	static
+../Core/Src/sdcard_drv.c:23:13:SD_ReadBlock	16	static
+../Core/Src/sdcard_drv.c:35:13:SD_WriteBlock	16	static

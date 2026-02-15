@@ -1,0 +1,5 @@
+../Core/Driver_Custom/gpio_drv.c:50:6:GPIO_Drv_Init	4	static
+../Core/Driver_Custom/gpio_drv.c:55:6:GPIO_Set	16	static
+../Core/Driver_Custom/gpio_drv.c:69:6:GPIO_Clear	16	static
+../Core/Driver_Custom/gpio_drv.c:82:6:GPIO_Toggle	16	static
+../Core/Driver_Custom/gpio_drv.c:94:9:GPIO_Read	24	static

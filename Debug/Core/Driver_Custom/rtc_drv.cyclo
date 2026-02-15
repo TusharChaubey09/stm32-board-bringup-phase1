@@ -1,0 +1,2 @@
+../Core/Driver_Custom/rtc_drv.c:13:6:RTC_Drv_Init	1
+../Core/Driver_Custom/rtc_drv.c:18:9:RTC_Is_Running	1

@@ -1,0 +1,2 @@
+../Core/Driver_Custom/adc_drv.c:33:6:ADC_Drv_Init	4	static
+../Core/Driver_Custom/adc_drv.c:38:10:ADC_Read	40	static
